@@ -4,9 +4,3 @@
 <div align="center">
   <a href="https://git.io/streak-stats"><img src="https://github-readme-streak-stats.herokuapp.com?user=ExityxXx&theme=radical&hide_border=true&card_width=502" alt="GitHub Streak" /></a>
 </div>
-
-# 🌹 - Stack:
-## C++
-## Python
-## Web Frontend
-
